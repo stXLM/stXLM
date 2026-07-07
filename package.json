@@ -1,0 +1,9 @@
+{
+  "name": "stxlm",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "packages/*"
+  ]
+}

@@ -1,0 +1,22 @@
+# Rust's output directory
+target
+
+# Local settings
+.soroban
+.stellar
+
+# Generated per test run
+test_snapshots/
+
+# Node
+node_modules/
+dist/
+.data/
+*.log
+
+# Env files with secrets
+.env
+.env.local
+backend/.env
+frontend/.env
+
